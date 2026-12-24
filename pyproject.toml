@@ -1,0 +1,15 @@
+[project]
+name = "langfuse-rag-poc"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "langfuse>=5.3.0",
+    "numpy>=2.5.5",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
